@@ -1,9 +1,9 @@
 files:
-- blockMapSize: 418709
-  sha512: 2VXGcgz2OV61XCyTjwtf3tLNzjJv3aBG6Rje2GpYEaqtPhvfPD+KInhHyakh6A9idZiOtbd6T1cUDEzUaKPdcw==
-  size: 400612753
-  url: https://github.com/kinetick-labs/kinetick-harness/releases/download/kh-v0.4.0-rc.3/kinetick-harness-0.4.0-rc.3-linux-x86_64.AppImage
-path: kinetick-harness-0.4.0-rc.3-linux-x86_64.AppImage
-releaseDate: '2026-12-30T14:26:28.145Z'
-sha512: 2VXGcgz2OV61XCyTjwtf3tLNzjJv3aBG6Rje2GpYEaqtPhvfPD+KInhHyakh6A9idZiOtbd6T1cUDEzUaKPdcw==
-version: 0.4.0-rc.3
+- blockMapSize: 418650
+  sha512: eeCyxSN6QKN2dlHSrGNpafGV/aJENVcLsNGHLx7jiuIcwvnR6mc5yajgz9+BdQGJEIkfO9bbSL7V/xQczdbu6w==
+  size: 400612694
+  url: https://github.com/kinetick-labs/kinetick-harness/releases/download/kh-v0.4.0-rc.4/kinetick-harness-0.4.0-rc.4-linux-x86_64.AppImage
+path: kinetick-harness-0.4.0-rc.4-linux-x86_64.AppImage
+releaseDate: '2026-12-30T15:27:12.141Z'
+sha512: eeCyxSN6QKN2dlHSrGNpafGV/aJENVcLsNGHLx7jiuIcwvnR6mc5yajgz9+BdQGJEIkfO9bbSL7V/xQczdbu6w==
+version: 0.4.0-rc.4
